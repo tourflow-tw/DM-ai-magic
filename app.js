@@ -756,5 +756,5 @@
   updateHistoryButtons();
   loadImage('./assets/demo-thailand-web.jpg','泰享樂_芭達雅曼谷_DM.jpg');
   if('serviceWorker' in navigator)
-    window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(error=>console.info('PWA 快取暫時無法啟用',error)));
+    window.addEventListener('load',()=>navigator.serviceWorker.register('/DM-ai-magic/sw.js',{scope:'/DM-ai-magic/',updateViaCache:'none'}).catch(error=>console.info('PWA 快取暫時無法啟用',error)));
 })();
